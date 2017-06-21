@@ -1,6 +1,6 @@
 ## Alerta view
 
-#import <UIKithttps://github.com/SeRoGu/Objetive-C-temas/wiki/Alertas/_edit#/UIKit.h>
+#import <UIKit/UIKit.h>
 @interface ViewController : UIViewController
 - (IBAction)mostrarMensaje:(id)sender;
 @end

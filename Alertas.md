@@ -1,9 +1,9 @@
 ## Alerta view
-
-#import <UIKit/UIKit.h>
+`#import <UIKit/UIKit.h>
 @interface ViewController : UIViewController
 - (IBAction)mostrarMensaje:(id)sender;
-@end
+@end`
+
  
 #import "ViewController.h"
 @interface ViewController ()

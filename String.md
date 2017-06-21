@@ -72,7 +72,7 @@ Eliminar un trozo de la nuestra cadena. Debemos tener en cuenta que para hacer e
 Todavía nos faltan algunas cosas trabajando con cadenas de texto, pero lo voy a dejar para la siguiente entrada, creo que se puede hacer muy pesada si lo pongo todo en una.
 Si alguien necesita realizar alguna operación determinada con su cadena y no lo consigue, que deje un comentario en la entrada y veremos como solucionarlo.
 
-Cargar TXT a un string
+## Cargar TXT a un string
     
     NSError *error;
     NSString *contenido = [NSString

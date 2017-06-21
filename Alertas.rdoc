@@ -6,7 +6,7 @@
 - (IBAction)mostrarMensaje:(id)sender;
 @end
 
-}))}))}))
+
 
 ``
 
@@ -21,11 +21,11 @@
     [message show];
 }
 @end
-
+}))}))}))
 ___________________________________
 ALERTA VIEW varios botones  
 http://untitled.es/alertas-uialertview-con-ios-varios-botones/
-
+(({(({(({
 #import <UIKit/UIKit.h>
 @interface ViewController : UIViewController <UIAlertViewDelegate> {
     IBOutlet UILabel *frase;
@@ -65,6 +65,6 @@ http://untitled.es/alertas-uialertview-con-ios-varios-botones/
     }
 }
 @end
- 
+ }))}))}))
 
 

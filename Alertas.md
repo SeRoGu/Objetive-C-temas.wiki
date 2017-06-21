@@ -1,6 +1,6 @@
 ## Alerta view
 
- 
+` 
 #import <UIKit/UIKit.h>
 @interface ViewController : UIViewController
 - (IBAction)mostrarMensaje:(id)sender;
@@ -16,6 +16,7 @@
     [message show];
 }
 @end
+`
 ___________________________________
 ALERTA VIEW varios botones  
 http://untitled.es/alertas-uialertview-con-ios-varios-botones/

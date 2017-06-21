@@ -1,17 +1,10 @@
 ## Alerta view
 
-(({(({(({
-
 #import <UIKit/UIKit.h>
 @interface ViewController : UIViewController
 - (IBAction)mostrarMensaje:(id)sender;
 @end
 
-
-
-``
-
- 
 #import "ViewController.h"
 @interface ViewController ()
 @end
@@ -22,7 +15,6 @@
     [message show];
 }
 @end
-}))}))}))
 ___________________________________
 ALERTA VIEW varios botones  
 http://untitled.es/alertas-uialertview-con-ios-varios-botones/
@@ -33,7 +25,6 @@ http://untitled.es/alertas-uialertview-con-ios-varios-botones/
 }
 - (IBAction)mostrarMensaje:(id)sender;
 @end
-
 
 #import "ViewController.h"
 @interface ViewController ()
@@ -66,6 +57,5 @@ http://untitled.es/alertas-uialertview-con-ios-varios-botones/
     }
 }
 @end
- }))}))}))
 
 

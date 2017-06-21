@@ -8,13 +8,13 @@ Para NSString se utiliza %@
     NSLog(@"Lo que hay en miCadena es: %@", miCadena);
 
 Para números enteros positivos o negativos, integer podemos utilizar %d o %i.
-`
+
     #import
     int prefijo = 924;
     int telefono = -111222;
     NSLog(@"Mi prefijo es: %d", prefijo);
     NSLog(@"Mi telefono es: %i", telefono);
-`
+
 %x Hexidecimal Integer
 %X Hexidecimal Integer
 %o Octal Integer

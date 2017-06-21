@@ -1,4 +1,4 @@
-## #import <UIKit/UIKit.h>
+## #import "ViewController.h"
 
     #import <UIKit/UIKit.h>
     @interface ViewController : UIViewController <UITableViewDelegate ,UITableViewDataSource >{
@@ -63,3 +63,52 @@
     }
     @end
 
+#import "PickerViewController.h"
+
+    #import "ViewController.h"
+    @interface PickerViewController : ViewController <UIPickerViewDataSource , UIPickerViewDelegate>{
+        NSMutableArray *elementos;
+    }
+    @property (strong, nonatomic) IBOutlet UILabel *label;
+    @property (strong, nonatomic) NSMutableArray *elementos;
+    @property (strong, nonatomic) IBOutlet UILabel *LabelPicker;
+    @end
+
+#import "PickerViewController.m"
+
+    #import "PickerViewController.h"
+    @interface PickerViewController ()
+    @end
+    @implementation PickerViewController
+    @synthesize elementos;
+    - (void)viewDidLoad {
+        [super viewDidLoad];
+        elementos = [[NSMutableArray alloc] initWithObjects:@"1", @"2", @"3", @"4", @"5", @"6", @"7", @"8", @"9", @"10", @"11", @"12", @"13", @"14", @"15", nil];
+        // Do any additional setup after loading the view.
+    }
+    - (void)didReceiveMemoryWarning {
+        [super didReceiveMemoryWarning];
+        // Dispose of any resources that can be recreated.
+    }
+    // returns the number of 'columns' to display.
+    - (NSInteger)numberOfComponentsInPickerView:(UIPickerView *)pickerView{
+        return 1;
+    }
+    // returns the # of rows in each component..
+    - (NSInteger)pickerView:(UIPickerView *)pickerView numberOfRowsInComponent:(NSInteger)component{
+        return [elementos count];
+    }
+    - (nullable NSString *)pickerView:(UIPickerView *)pickerView titleForRow:(NSInteger)row forComponent:(NSInteger)component {
+        return [elementos objectAtIndex:row];
+    }
+    - (void)pickerView:(UIPickerView *)pickerView didSelectRow:(NSInteger)row inComponent:(NSInteger)component {                                            
+        [ self.LabelPicker setText: elementos[row ] ] ;        
+    }
+    @end
+
+## #import "ViewController.h"
+
+    #import "ViewController.h"
+    @interface LabelViewController : ViewController
+    @property (strong, nonatomic) IBOutlet UILabel *label;
+    @end

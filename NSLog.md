@@ -2,9 +2,11 @@ Datos NSLog con Data formatters
 
 data formatters iOS
 Para NSString se utiliza %@
+    #import
     NSString * miCadena = @"Soy el texto almacenado.";
     NSLog(@"Lo que hay en miCadena es: %@", miCadena);
 Para números enteros positivos o negativos, integer podemos utilizar %d o %i.
+    #import
     int prefijo = 924;
     int telefono = -111222;
     NSLog(@"Mi prefijo es: %d", prefijo);

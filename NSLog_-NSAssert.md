@@ -47,7 +47,7 @@ Para números enteros positivos o negativos, integer podemos utilizar %d o %i.
 ### Declaration
 
     #define NSAssert(condition, desc, ...)
-
+[https://developer.apple.com/documentation/foundation/nsassert?preferredLanguage=occ](https://developer.apple.com/documentation/foundation/nsassert?preferredLanguage=occ)
 Parameters
 condition
 An expression that evaluates to YES or NO.
